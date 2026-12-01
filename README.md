@@ -2,6 +2,8 @@
 
 **Marine Liquid-Desiccant & Indirect/Direct Evaporative Dehumidifier / Air Conditioner with Gradual Titanium Heat Recovery**
 
+![XeroDorade 4-Loop Marine Liquid-Desiccant & M-Cycle IDEC Cutaway](images/xero-dorade-4loop-cutaway.png)
+
 `xero-dorade` (**XeroDorade** — combining *Xero-* [dry] and *Dorade* [the classic marine deck ventilation box that separates water from air]) is an ultra-low-power marine HVAC and cabin dehumidification project. It decouples latent humidity removal from sensible cooling using **internally cooled hydrophobic membrane liquid-desiccant contactors**, a **gradual slow-flow Grade 2 Titanium recuperative heat exchanger**, **Indirect + Direct Evaporative Cooling (`IDEC` / Maisotsenko M-Cycle)**, and **3-stage marine salt-aerosol pre-filtration with cabin energy recovery (`HRV/ERV`)**.
 
 ---
